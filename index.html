@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Explore India - Travel Agency</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body { font-family: Verdana, sans-serif; margin: 0; background: #f0f6fa;}
+        header { background: #2563a6; color: #fff; padding: 22px 0; text-align: center; }
+        nav { background: #165087; display: flex; justify-content: center;}
+        nav a { color: #fff; padding: 14px 28px; text-decoration: none; font-weight: bold; transition: background 0.2s;}
+        nav a:hover { background: #2563a6; }
+        section { padding: 24px 12px; max-width: 900px; margin: auto; background: #fff; margin-bottom: 16px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.06);}
+        h2 { color: #2563a6;}
+        .cards { display: flex; flex-wrap: wrap; gap: 24px; }
+        .card { flex: 1; min-width: 260px; background: #f9fafc; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); padding: 16px;}
+        .card img { width: 100%; border-radius: 4px; height: 120px; object-fit: cover;}
+        .booking-form label { display: block; margin: 12px 0 6px;}
+        .booking-form input, .booking-form select, .booking-form textarea {
+            width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px; font-size: 15px;
+        }
+        .booking-form button {
+            background: #2563a6; color: #fff; border: none; padding: 10px 20px; border-radius: 4px; font-size: 16px; margin-top: 6px;
+            cursor: pointer;
+        }
+        .booking-form button:hover { background: #165087; }
+        footer { background: #2563a6; color: #fff; text-align: center; padding: 12px 0; margin-top: 24px;}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Explore India - Travel Agency</h1>
+        <p>Best Tours & Trips Across India</p>
+    </header>
+    <nav>
+        <a href="#tours">Tours</a>
+        <a href="#booking">Booking Inquiry</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <section id="tours">
+        <h2>Featured Tour Packages</h2>
+        <div class="cards">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" alt="Himalayas">
+                <h3>Himalayan Adventure</h3>
+                <p>
+                    Discover the breathtaking beauty of the Himalayas: Shimla, Manali, Leh & Ladakh.<br>
+                    <b>Duration:</b> 7 days<br>
+                    <b>Highlights:</b> Trekking, Lake Tours, Snow Adventures.
+                </p>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308" alt="Goa Beach">
+                <h3>Goa Beaches & Fun</h3>
+                <p>
+                    Enjoy golden beaches, water sports, and vibrant nightlife in Goa.<br>
+                    <b>Duration:</b> 5 days<br>
+                    <b>Highlights:</b> Beach Parties, River Cruises, Heritage Walks.
+                </p>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e" alt="Rajasthan">
+                <h3>Royal Rajasthan</h3>
+                <p>
+                    Experience the royal palaces and desert culture: Jaipur, Udaipur, Jaisalmer.<br>
+                    <b>Duration:</b> 6 days<br>
+                    <b>Highlights:</b> Fort Tours, Camel Safaris, Folk Dance.
+                </p>
+            </div>
+        </div>
+        <div class="cards">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca" alt="Kerala Backwater">
+                <h3>Magical Kerala</h3>
+                <p>
+                    Cruise through serene backwaters, lush hills, and spice gardens in Kerala.<br>
+                    <b>Duration:</b> 6 days<br>
+                    <b>Highlights:</b> Houseboats, Ayurvedic Spa, Wildlife Safari.
+                </p>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1499346030926-9a72daac6c63" alt="Varanasi">
+                <h3>Spiritual Varanasi</h3>
+                <p>
+                    Explore ancient temples and the spiritual traditions of Varanasi.<br>
+                    <b>Duration:</b> 4 days<br>
+                    <b>Highlights:</b> Ganga Aarti, Temple Visits, Boat Ride.
+                </p>
+            </div>
+        </div>
+    </section>
+    <section id="booking">
+        <h2>Booking Inquiry</h2>
+        <form class="booking-form" action="#" method="post">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required>
+            
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
+            
+            <label for="package">Select Tour Package</label>
+            <select id="package" name="package">
+                <option>Himalayan Adventure</option>
+                <option>Goa Beaches & Fun</option>
+                <option>Royal Rajasthan</option>
+                <option>Magical Kerala</option>
+                <option>Spiritual Varanasi</option>
+            </select>
+            
+            <label for="message">Special Requests / Queries</label>
+            <textarea id="message" name="message" rows="3"></textarea>
+            
+            <button type="submit">Send Inquiry</button>
+        </form>
+    </section>
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>
+            Address: 101 Travel House, New Delhi, India<br>
+            Email: info@exploreindia.com<br>
+      
+            Phone:+91 9661355045
+        </p>
+    </section>
+    <footer>
+        &copy; 2025 Explore India Travel Agency | All rights reserved
+    </footer>
+</body>
+</html>
